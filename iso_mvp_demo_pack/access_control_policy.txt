@@ -1,0 +1,4 @@
+Access Control Policy
+
+-   MFA is required for all users
+-   Least privilege principle is enforced

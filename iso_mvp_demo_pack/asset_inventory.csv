@@ -1,0 +1,3 @@
+asset_id,name,owner,classification
+A001,Prod DB,Backend Team,Confidential
+A002,Web App,Frontend Team,Internal

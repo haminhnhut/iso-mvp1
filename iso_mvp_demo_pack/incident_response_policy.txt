@@ -1,0 +1,4 @@
+Incident Response Policy
+
+-   Incidents must be reported within 24 hours
+-   Severity levels defined

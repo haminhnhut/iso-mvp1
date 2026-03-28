@@ -1,0 +1,3 @@
+risk,likelihood,impact,mitigation
+Data breach,High,High,Encryption + monitoring
+Insider threat,Medium,High,Access controls
